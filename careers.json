@@ -1,0 +1,211 @@
+{
+  "careers": [
+    {
+      "title": "Data Scientist",
+      "required_skills": ["python", "statistics", "machine learning", "data visualization", "pandas", "sql", "feature engineering"],
+      "roadmap": [
+        "Learn Python and essential libraries (numpy, pandas, matplotlib)",
+        "Master statistics and probability for data analysis",
+        "Learn machine learning fundamentals and scikit-learn",
+        "Practice feature engineering and model evaluation",
+        "Learn deep learning basics with TensorFlow/PyTorch",
+        "Work on end-to-end projects and Kaggle competitions",
+        "Prepare for interviews and build portfolio"
+      ],
+      "certifications": ["IBM Data Science Professional Certificate", "Google Data Analytics Certificate", "Microsoft Certified: Azure Data Scientist Associate"],
+      "projects": ["Predictive model for house prices", "Customer segmentation pipeline", "Time-series forecasting project"],
+      "salary_range": "$80,000 - $140,000"
+    },
+    {
+      "title": "AI Engineer",
+      "required_skills": ["python", "deep learning", "neural networks", "pytorch", "tensorflow", "model deployment", "docker"],
+      "roadmap": [
+        "Learn Python and ML fundamentals",
+        "Study deep learning and architectures (CNNs, RNNs, Transformers)",
+        "Practice with PyTorch and TensorFlow",
+        "Learn model optimization and scaling",
+        "Build end-to-end ML pipelines and deploy models",
+        "Master containerization and cloud deployment"
+      ],
+      "certifications": ["TensorFlow Developer Certificate", "AWS Certified Machine Learning – Specialty"],
+      "projects": ["Image classification pipeline", "NLP sentiment analysis with transformer", "Deploying models with FastAPI and Docker"],
+      "salary_range": "$100,000 - $170,000"
+    },
+    {
+      "title": "Machine Learning Engineer",
+      "required_skills": ["python", "machine learning", "scikit-learn", "deployment", "docker", "sql", "data pipelines"],
+      "roadmap": [
+        "Master Python and data handling",
+        "Learn ML algorithms and scikit-learn",
+        "Understand model deployment practices",
+        "Build data pipelines and ETL processes",
+        "Focus on MLOps and monitoring"
+      ],
+      "certifications": ["Google Professional Machine Learning Engineer", "AWS Certified Machine Learning – Specialty"],
+      "projects": ["Model deployment with REST API", "End-to-end pipeline with Airflow", "Monitoring ML models in production"],
+      "salary_range": "$95,000 - $160,000"
+    },
+    {
+      "title": "Web Developer",
+      "required_skills": ["html", "css", "javascript", "responsive design", "version control", "basic backend"],
+      "roadmap": [
+        "Learn HTML, CSS, and JavaScript",
+        "Build responsive layouts and UI components",
+        "Learn a front-end framework (React or Vue)",
+        "Understand basic backend concepts and APIs",
+        "Build projects and deploy to static hosts"
+      ],
+      "certifications": ["freeCodeCamp Responsive Web Design", "Microsoft Certified: HTML5"],
+      "projects": ["Personal portfolio site", "Interactive to-do app", "Responsive landing page"],
+      "salary_range": "$50,000 - $100,000"
+    },
+    {
+      "title": "Full Stack Developer",
+      "required_skills": ["javascript", "react", "node.js", "databases", "rest api", "html", "css"],
+      "roadmap": [
+        "Master HTML, CSS, and JavaScript",
+        "Learn a front-end framework (React)",
+        "Learn Node.js and build REST APIs",
+        "Understand databases (SQL/NoSQL)",
+        "Deploy full-stack apps and CI/CD"
+      ],
+      "certifications": ["AWS Certified Developer – Associate", "Coursera Full Stack Web Developer"],
+      "projects": ["Full-stack blog app", "e-commerce prototype", "Real-time chat app"],
+      "salary_range": "$80,000 - $150,000"
+    },
+    {
+      "title": "Cybersecurity Analyst",
+      "required_skills": ["networking", "security fundamentals", "linux", "incident response", "threat analysis"],
+      "roadmap": [
+        "Learn networking and operating systems",
+        "Understand security fundamentals and cryptography",
+        "Practice on Linux and security tooling",
+        "Learn incident response and forensics",
+        "Get hands-on with labs and capture-the-flag"
+      ],
+      "certifications": ["CompTIA Security+", "Certified Ethical Hacker (CEH)"],
+      "projects": ["Vulnerability assessment report", "Set up SIEM and alerts", "Threat hunting exercise"],
+      "salary_range": "$70,000 - $130,000"
+    },
+    {
+      "title": "Cloud Engineer",
+      "required_skills": ["cloud platforms", "aws", "azure", "gcp", "infrastructure as code", "terraform"],
+      "roadmap": [
+        "Learn cloud fundamentals and services",
+        "Get hands-on with AWS/Azure/GCP",
+        "Learn IaC with Terraform",
+        "Practice networking and security in cloud",
+        "Deploy scalable systems and monitoring"
+      ],
+      "certifications": ["AWS Certified Solutions Architect", "Google Cloud Professional Cloud Architect"],
+      "projects": ["Deploy a microservice on AWS", "Build CI/CD with cloud services", "Automate infra with Terraform"],
+      "salary_range": "$90,000 - $160,000"
+    },
+    {
+      "title": "DevOps Engineer",
+      "required_skills": ["ci/cd", "docker", "kubernetes", "automation", "scripting", "monitoring"],
+      "roadmap": [
+        "Learn Linux and scripting",
+        "Master Docker and containerization",
+        "Learn Kubernetes and orchestration",
+        "Set up CI/CD pipelines",
+        "Implement monitoring and logging"
+      ],
+      "certifications": ["Certified Kubernetes Administrator (CKA)", "AWS Certified DevOps Engineer"],
+      "projects": ["CI/CD for microservices", "Kubernetes deployment for an app", "Infrastructure automation scripts"],
+      "salary_range": "$95,000 - $170,000"
+    },
+    {
+      "title": "Business Analyst",
+      "required_skills": ["communication", "sql", "excel", "data analysis", "requirements gathering"],
+      "roadmap": [
+        "Learn business analysis basics",
+        "Master Excel and SQL for data analysis",
+        "Learn visualization and storytelling",
+        "Practice writing requirements and stakeholder communication"
+      ],
+      "certifications": ["IIBA ECBA", "PMI-PBA"],
+      "projects": ["Requirements document for a product", "Dashboard for business KPIs"],
+      "salary_range": "$60,000 - $110,000"
+    },
+    {
+      "title": "UI/UX Designer",
+      "required_skills": ["design fundamentals", "figma", "user research", "prototyping", "visual design"],
+      "roadmap": [
+        "Learn design fundamentals and typography",
+        "Practice user research and personas",
+        "Master Figma or Sketch for prototyping",
+        "Build case studies and iterate with users"
+      ],
+      "certifications": ["NN/g UX Certification", "Coursera UI/UX Specialization"],
+      "projects": ["Redesign an app UI", "Create a full UX case study"],
+      "salary_range": "$65,000 - $130,000"
+    },
+    {
+      "title": "Product Manager",
+      "required_skills": ["roadmapping", "prioritization", "communication", "market research", "data-driven decisions"],
+      "roadmap": [
+        "Learn product management fundamentals",
+        "Practice market and user research",
+        "Learn prioritization frameworks",
+        "Work closely with engineering and design",
+        "Build product sense through projects"
+      ],
+      "certifications": ["Pragmatic Institute Product Management", "Product School Certificate"],
+      "projects": ["Define product specs for an MVP", "Run a user research study"],
+      "salary_range": "$90,000 - $180,000"
+    },
+    {
+      "title": "Mobile App Developer",
+      "required_skills": ["swift", "kotlin", "react native", "mobile ui", "api integration"],
+      "roadmap": [
+        "Learn platform basics (Swift/Kotlin) or React Native",
+        "Master mobile UI patterns and navigation",
+        "Integrate with APIs and local storage",
+        "Deploy to App Store / Play Store"
+      ],
+      "certifications": ["Google Associate Android Developer"],
+      "projects": ["To-do app with sync", "Mobile e-commerce prototype"],
+      "salary_range": "$70,000 - $140,000"
+    },
+    {
+      "title": "Blockchain Developer",
+      "required_skills": ["solidity", "smart contracts", "ethereum", "web3", "cryptography"],
+      "roadmap": [
+        "Learn blockchain fundamentals and cryptography",
+        "Study Ethereum and smart contract development",
+        "Practice Solidity and security patterns",
+        "Build dApps and integrate with web3 libraries"
+      ],
+      "certifications": ["Certified Blockchain Developer"],
+      "projects": ["Smart contract for token", "Decentralized voting app"],
+      "salary_range": "$90,000 - $170,000"
+    },
+    {
+      "title": "Software Engineer",
+      "required_skills": ["programming", "data structures", "algorithms", "system design", "version control"],
+      "roadmap": [
+        "Master programming fundamentals",
+        "Learn data structures and algorithms",
+        "Practice system design basics",
+        "Build projects and prepare for interviews"
+      ],
+      "certifications": ["CS Degree or equivalent experience"],
+      "projects": ["Backend service with REST API", "Design scalable system sample"],
+      "salary_range": "$80,000 - $160,000"
+    },
+    {
+      "title": "Data Analyst",
+      "required_skills": ["sql", "excel", "python", "data visualization", "tableau", "pandas"],
+      "roadmap": [
+        "Learn Excel and SQL basics",
+        "Master Python for data analysis (pandas)",
+        "Build visualizations and dashboards",
+        "Practice storytelling with data and projects"
+      ],
+      "certifications": ["Google Data Analytics", "Tableau Desktop Specialist"],
+      "projects": ["Sales dashboard in Tableau", "Exploratory data analysis report"],
+      "salary_range": "$55,000 - $110,000"
+    }
+  ]
+}
